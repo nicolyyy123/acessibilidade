@@ -1,0 +1,243 @@
+<!DOCTYPE html>  
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bossa Nova</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Orbitron:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="p-4">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <div class="logo">Bossa</div>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#artistas">Artistas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+      <div id="acessibilidade" class="menu-acessibilidade">
+        <button id="botao-acessibilidade" type="button" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">acessibilidade</button>
+        <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+          <button id="aumentar-fonte" type="button" class="btn btn-primary fw-bold">A+</button>
+          <button id="diminuir-fonte" type="button" class="btn btn-primary fw-bold">A-</button>
+          <button id="alterna-contraste" type="button" class="btn btn-primary fw-bold"><i class="bi bi-shadows"></i></button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section id="inicio" class="hero">
+      <div>
+        <h1>A Magia da Bossa Nova</h1>
+        <p class="lead">Ritmo, suavidade e estilo que conquistam gerações</p>
+        <div class="hero-actions">
+          <a href="#sobre" class="btn-glow">Descobrir Mais</a>
+          <a href="#contato" class="btn-ghost">Fale Conosco</a>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80" style="border-radius: 5px; width: 400px; height: 250px; object-fit: cover; object-position: center; border-radius: 12px;" alt="Show de bossa nova com violão e microfone" class="hero-img">
+    </section>
+
+    <section id="sobre" class="section">
+      <div class="card-decorator">
+        <div class="loyalt">SOBRE</div>
+        <h2>A Essência da Bossa Nova</h2>
+        <p class="section-sub">
+          A bossa nova surgiu no final dos anos 1950 como uma fusão do samba tradicional com influências do jazz, criando um estilo suave e sofisticado que conquistou o mundo. Com harmonias complexas, ritmo sincopado e letras poéticas, a bossa nova se tornou um dos movimentos mais importantes da música brasileira. Ícones como João Gilberto, Tom Jobim e Vinicius de Moraes criaron clássicos atemporais como "Garota de Ipanema" e "Chega de Saudade", que continuam a inspirar artistas em todo o mundo. A bossa nova representa não apenas um gênero musical, mas um estilo de vida descontraído e elegante que captura a essência do Rio de Janeiro e da cultura brasileira.
+        </p>
+        
+        <div class="row mt-5">
+          <div class="col-md-6 col-lg-3 mb-4">
+            <div class="card-info">
+              <div class="icon"><i class="bi bi-music-note-beamed"></i></div>
+              <h3>Ritmo Característico</h3>
+              <p>O ritmo da bossa nova é suave e sincopado, com batidas que lembran o balanço das ondas do mar.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 mb-4">
+            <div class="card-info">
+              <div class="icon"><i class="bi bi-file-music"></i></div>
+              <h3>Harmonias Complexas</h3>
+              <p>Utiliza acordes sofisticados e modulações, influenciados pelo jazz, criando uma sonoridade única.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 mb-4">
+            <div class="card-info">
+              <div class="icon"><i class="bi bi-mic"></i></div>
+              <h3>Interpretação Contida</h3>
+              <p>O canto é suave e intimista, quase sussurrado, contrastando com estilos mais dramáticos.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3 mb-4">
+            <div class="card-info">
+              <div class="icon"><i class="bi bi-pencil"></i></div>
+              <h3>Letras Poéticas</h3>
+              <p>As letras frequentemente exploram temas como amor, saudade, mar e a beleza do Rio de Janeiro.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section">
+      <h2>Galeria em Destaque</h2>
+      <p class="section-sub">Momentos que definem a estética da bossa nova</p>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://salvadorentretenimento.com.br/wp-content/uploads/2023/05/Luiz-Caldas-canta-Bossa-Nova.jpg" alt="Show de bossa nova com violão">
+          <div class="cap">
+            <p>Show de Bossa Nova</p>
+            <span class="chip">Show</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Festival de música com público">
+          <div class="cap">
+            <p>Festival de Música</p>
+            <span class="chip">Festival</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://i.pinimg.com/736x/bd/0c/8d/bd0c8d48f0b3b86de20e71781029a6ef--color-inspiration-nova.jpg" alt="Capa de álbum de bossa nova">
+          <div class="cap">
+            <p>Arte de Álbum</p>
+            <span class="chip">Cover</span>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.k0KXmgyoKFZ73oIeQjLa0gHaEK?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Backstage com artista">
+          <div class="cap">
+            <p>Backstage</p>
+            <span class="chip">Behind</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="artistas" class="section">
+      <h2>Ícones da Bossa Nova</h2>
+      <p class="section-sub">Os artistas que moldaram e popularizaram este gênero musical único</p>
+      
+      <div class="row">
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="card-artista">
+            <img src="https://akamai.sscdn.co/tb/cifra-blog/pt/wp-content/uploads/2022/02/c4c4a55-joao-gilberto.jpg" alt="João Gilberto">
+            <div class="info">
+              <span class="tag">Pioneiro</span>
+              <h3>João Gilberto</h3>
+              <p>Considerado o pai da bossa nova, revolucionou a maneira de tocar violão e cantar, criando o estilo característico do gênero.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="card-artista">
+            <img src="https://akamai.sscdn.co/tb/letras-blog/wp-content/uploads/2020/10/9294b62-TvIhOKz6OQk.jpg" alt="Tom Jobim">
+            <div class="info">
+              <span class="tag">Compositor</span>
+              <h3>Tom Jobim</h3>
+              <p>Maestro and compositor genial, criou clássicos como "Garota de Ipanema" e "Desafinado", levando a bossa nova para o mundo.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="card-artista">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.SwZKxmTwkKgE_gvRwg2pyAHaFu?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Vinicius de Moraes">
+            <div class="info">
+              <span class="tag">Poeta</span>
+              <h3>Vinicius de Moraes</h3>
+              <p>Poeta e diplomata, suas letras poéticas foram essenciais para a bossa nova, com composições que se tornaram hinos.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 mb-4">
+          <div class="card-artista">
+            <img src="https://tse3.mm.bing.net/th/id/OIP.6443AdVIW2kYQ_A-Mc2BIAHaE2?r=0&cb=thfc1&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Nara Leão">
+            <div class="info">
+              <span class="tag">Musa</span>
+              <h3>Nara Leão</h3>
+              <p>Conhecida como "Musa da Bossa Nova", teve papel fundamental na disseminação do movimento e depois na MPB.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card-decorator">
+        <h2>Curiosidades sobre a Bossa Nova</h2>
+        <div class="row">
+          <div class="col-md-6">
+            <h4>Origem do Name</h4>
+            <p>"Bossa Nova" significa "nova tendência" ou "nova onda" em gíria carioca da época. O termo foi popularizado pela música "Desafinado" de Tom Jobim e Newton Mendonça.</p>
+            
+            <h4>Reconhecimento Internacional</h4>
+            <p>Em 1962, ocorreu o histórico concerto no Carnegie Hall de Nova York, que levou a bossa nova para o mundo e influenciou jazzistas como Stan Getz e Charlie Byrd.</p>
+          </div>
+          <div class="col-md-6">
+            <h4>Influências Duradouras</h4>
+            <p>A bossa nova influenciou diversos artistas internacionais como Frank Sinatra, Ella Fitzgerald e até os Beatles, que incorporaram elementos do estilo em algumas composições.</p>
+            
+            <h4>Legado Cultural</h4>
+            <p>Em 2005, a bossa nova foi declarada patrimônio cultural do Rio de Janeiro, reconhecendo sua importância para a cultura brasileira e sua cidade de origem.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="section">
+      <h2>Entre em Contato</h2>
+      <p class="section-sub">Tem perguntas sobre bossa nova ou quer compartilhar sua paixão por este gênero?</p>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="formulario">
+            <form>
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label for="nome" class="form-label">Nome Completo</label>
+                  <input type="text" id="nome" name="nome" class="form-control" placeholder="Como devemos chamá-lo?">
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label for="email" class="form-label">Endereço de Email</label>
+                  <input type="email" id="email" name="email" class="form-control" placeholder="emaaiw123@gmail.com">
+                </div>
+              </div>
+              <div class="mb-3">
+                <label for="assunto" class="form-label">Assunto</label>
+                <input type="text" id="assunto" name="assunto" class="form-control" placeholder="Sobre o que você gostaria de conversar?">
+              </div>
+              <div class="mb-4">
+                <label for="mensagem" class="form-label">Sua Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="5" class="form-control" placeholder="Escreva aqui sua mensagem..."></textarea>
+              </div>
+              <div class="d-flex gap-3 flex-wrap">
+                <button type="submit" class="btn-glow flex-grow-1">Enviar Mensagem</button>
+                <a href="#inicio" class="btn-ghost flex-grow-1 text-center">Voltar ao Início</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Conecte-se conosco nas redes sociais</p>
+    <div class="mb-2">
+      <a href="#"><i class="bi bi-spotify"></i></a>
+      <a href="#"><i class="bi bi-youtube"></i></a>
+      <a href="#"><i class="bi bi-instagram"></i></a>
+      <a href="#"><i class="bi bi-facebook"></i></a>
+    </div>
+    <p class="mt-2">Nicoly - 2025 &copy; | Desenvolvido com paixão pela música brasileira</p>
+  </footer>
+  
+<script src="./script.js"></script>
+</body>
+</html>
